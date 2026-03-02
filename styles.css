@@ -1,0 +1,86 @@
+* {
+  font-family: Arial, sans-serif;
+}
+p {
+  line-height: 1.6;
+}
+
+.panel {
+  background-color: #f3f3f3;
+  padding: 12px;
+}
+#tasks {
+  background-color: #e9eef6;
+}
+
+h1, .panel-title {
+  color: #2a2a7a;
+}
+
+section a {
+  text-decoration: none;
+}
+.list > li {
+  margin-bottom: 6px;
+}
+
+.panel-title + p {
+  font-style: italic;
+}
+.panel-title ~ p {
+  color: #444;
+}
+
+input[type="email"] {
+  background-color: #fff8d6;
+}
+input[placeholder] {
+  border: 1px solid #c0c0c0;
+}
+a[target="_blank"] {
+  color: green;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+.urgent:hover {
+  cursor: pointer;
+}
+#page-title::first-letter {
+  font-size: 180%;
+  color: navy;
+}
+.note::before {
+  content: "+ ";
+}
+
+section {
+  color: #333;
+  font-size: 18px;
+}
+
+#tasks p {
+  color: #0a4a7a;
+}
+/* 
+  EXPLANATION: Because #tasks p is more specific (descendant selector) 
+  than the inherited color on the #tasks container, the paragraph 
+  color is overridden to #0a4a7a while maintaining inherited 
+  font-size.
+*/
+a:visited {
+    color: #7a7a7a;
+}
+
+.list li.done {
+    text-decoration: line-through;
+}
+
+.list li:nth-child(2) {
+    color: orange;
+}
+
+#more p.note + p {
+    font-weight: bold;
+}
